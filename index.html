@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Student Assistant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>🤖 AI Student Assistant</h1>
+
+<h2>🔎 Resource Finder</h2>
+
+<input type="text" id="topic" placeholder="Enter subject">
+
+<button onclick="searchResources()">Find Resources</button>
+
+<div id="resources"></div>
+
+<hr>
+
+<h2>📅 Study Plan Generator</h2>
+
+<input type="text" id="syllabus" placeholder="Enter subject">
+
+<button onclick="generatePlan()">Generate Plan</button>
+
+<div id="plan"></div>
+
+<hr>
+
+<h2>🤖 Ask AI Doubt</h2>
+
+<input type="text" id="question" placeholder="Ask a question">
+
+<button onclick="askAI()">Ask AI</button>
+
+<div id="aiAnswer"></div>
+
+<hr>
+
+<h2>📊 Study Progress Tracker</h2>
+
+<input type="number" id="studyHours" placeholder="Enter hours studied">
+
+<button onclick="updateProgress()">Add Study Hours</button>
+
+<canvas id="progressChart" width="400"></canvas>
+<script src="script.js"></script>
+<script src="ai.js"></script>
+<script src="progress.js"></script>
+
+</body>
+</html>
